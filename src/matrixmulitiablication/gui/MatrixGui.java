@@ -53,7 +53,7 @@ public class MatrixGui extends JFrame {
         JMenu help = new JMenu("Help");
         JMenuItem about = new JMenuItem("About");
         about.addActionListener(e -> JOptionPane.showMessageDialog(this,
-                "Matrix Multiplication GUI\nAuthor: Adham Ali\nUses Fork/Join and Sequential implementations."));
+                "Matrix Multiplication GUI\nAuthor: Adham Ali, Ahmed Sameh, Faisal Khattab, Ghaida'a AlTayeb, Hana'a Babakr, Noha AlSadek\nUses Fork/Join and Sequential implementations."));
         help.add(about);
         mb.add(help);
         return mb;
